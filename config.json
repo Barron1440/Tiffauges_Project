@@ -1,6 +1,6 @@
 {
     "db_host": "192.168.1.44",
     "db_user": "prelati_admin",
-    "admin_email": "jean.de.malestroit.archives@proton.me",
+    "admin_email": "YOUR_EMAIL_HERE",
     "auto_backup": true
 }
